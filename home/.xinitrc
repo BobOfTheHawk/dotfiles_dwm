@@ -4,6 +4,9 @@ xrdb ~/.Xresources
 # key repeat delay and rate
 xset r rate 300 30
 
+xkbset bouncekeys 40
+xkbset exp '=bouncekeys'
+
 # monitor setup
 xrandr --output DP-4 --mode 2560x1600 --rate 165
 
